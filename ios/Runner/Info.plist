@@ -45,5 +45,11 @@
 	<true/>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>SoloSteps needs access to your location to show solo-friendly spots nearby.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>SoloSteps needs access to your location to show solo-friendly spots nearby.</string>
+	<key>AMapApiKey</key>
+	<string>YOUR_AMAP_KEY</string>
 </dict>
 </plist>
